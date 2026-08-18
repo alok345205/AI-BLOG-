@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Revolution Blog - Discover the Future of AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-blur"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <h1>AI Revolution</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#blogs" class="nav-link">Blogs</a></li>
+                <li><a href="#topics" class="nav-link">Topics</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Welcome to AI Revolution</h1>
+                <p class="hero-subtitle">Explore the cutting-edge world of Artificial Intelligence, Autonomous Agents, and Modern AI Frameworks</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('blogs')">Explore Blogs</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('topics')">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cube"></div>
+                <div class="floating-circle"></div>
+                <div class="floating-square"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Blogs Section -->
+    <section id="blogs" class="blogs-section">
+        <div class="container">
+            <h2 class="section-title">Featured Blog Posts</h2>
+            <div class="blogs-grid">
+                <!-- Blog 1: Agentic AI -->
+                <article class="blog-card" data-category="agentic-ai">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>🤖</span>
+                        </div>
+                        <span class="blog-category">Agentic AI</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Rise of Agentic AI: Autonomous Agents in 2025</h3>
+                        <p>Discover how autonomous AI agents are revolutionizing the way we work. Learn about decision-making frameworks, multi-step reasoning, and real-world applications of agentic systems.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">8 min read</span>
+                            <span class="date">Aug 18, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('agentic-ai')">Read Full Article</button>
+                    </div>
+                </article>
+
+                <!-- Blog 2: MCP Servers -->
+                <article class="blog-card" data-category="mcp-servers">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>🖥️</span>
+                        </div>
+                        <span class="blog-category">MCP Servers</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Model Context Protocol: Building Smart Server Architectures</h3>
+                        <p>Understand the Model Context Protocol and how it enables seamless communication between AI models and external systems. Explore best practices for MCP server implementation.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">6 min read</span>
+                            <span class="date">Aug 16, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('mcp-servers')">Read Full Article</button>
+                    </div>
+                </article>
+
+                <!-- Blog 3: LangGraph -->
+                <article class="blog-card" data-category="langgraph">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>📊</span>
+                        </div>
+                        <span class="blog-category">LangGraph</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>LangGraph: Building Complex AI Workflows with Ease</h3>
+                        <p>Master LangGraph for creating sophisticated AI applications. Learn state management, graph-based workflows, and how to orchestrate multiple AI components seamlessly.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">7 min read</span>
+                            <span class="date">Aug 14, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('langgraph')">Read Full Article</button>
+                    </div>
+                </article>
+
+                <!-- Blog 4: LangChain -->
+                <article class="blog-card" data-category="langchain">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <span>🔗</span>
+                        </div>
+                        <span class="blog-category">LangChain</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>LangChain Mastery: Building Production-Ready LLM Apps</h3>
+                        <p>Deep dive into LangChain ecosystem. Explore prompt engineering, memory management, RAG systems, and building end-to-end LLM-powered applications with confidence.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">9 min read</span>
+                            <span class="date">Aug 12, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('langchain')">Read Full Article</button>
+                    </div>
+                </article>
+
+                <!-- Blog 5: AI & Automation -->
+                <article class="blog-card" data-category="ai-automation">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span>⚙️</span>
+                        </div>
+                        <span class="blog-category">AI Automation</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>AI-Powered Automation: From Theory to Practice</h3>
+                        <p>Transform your business with AI automation. Learn integration patterns, workflow optimization, and real-world case studies of successful AI implementation.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">7 min read</span>
+                            <span class="date">Aug 10, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('ai-automation')">Read Full Article</button>
+                    </div>
+                </article>
+
+                <!-- Blog 6: Future of AI -->
+                <article class="blog-card" data-category="future-ai">
+                    <div class="blog-image-container">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span>🚀</span>
+                        </div>
+                        <span class="blog-category">Future AI</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Future of AI: Trends to Watch in 2025</h3>
+                        <p>Stay ahead of the curve with emerging AI trends. Explore multimodal AI, improved efficiency, advanced reasoning, and what the next generation of AI holds.</p>
+                        <div class="blog-meta">
+                            <span class="read-time">6 min read</span>
+                            <span class="date">Aug 08, 2025</span>
+                        </div>
+                        <button class="btn btn-read" onclick="readBlog('future-ai')">Read Full Article</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="topics-section">
+        <div class="container">
+            <h2 class="section-title">AI Topics We Cover</h2>
+            <div class="topics-grid">
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">🤖</div>
+                    <h3>Agentic AI</h3>
+                    <p>Autonomous agents, decision-making, multi-step reasoning</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">🖥️</div>
+                    <h3>MCP Servers</h3>
+                    <p>Protocol architecture, model integration, communication</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">📊</div>
+                    <h3>LangGraph</h3>
+                    <p>State management, workflow orchestration, graph systems</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">🔗</div>
+                    <h3>LangChain</h3>
+                    <p>LLM integration, memory, RAG, prompt engineering</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">⚙️</div>
+                    <h3>AI Automation</h3>
+                    <p>Workflow optimization, implementation, integration</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+                <div class="topic-card" onclick="scrollToSection('blogs')">
+                    <div class="topic-icon">🚀</div>
+                    <h3>Future Trends</h3>
+                    <p>Emerging technologies, predictions, industry insights</p>
+                    <span class="topic-arrow">→</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Full Articles -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="article-container">
+                <!-- Content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AI Revolution Blog</h4>
+                    <p>Your go-to resource for cutting-edge AI knowledge and insights.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#blogs">Blogs</a></li>
+                        <li><a href="#topics">Topics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">LinkedIn</a>
+                        <a href="#" class="social-icon">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Revolution Blog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
